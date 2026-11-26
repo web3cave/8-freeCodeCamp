@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-25T16:37:59.216Z</id>
+    <id>urn:2026-11-26T16:10:52.518Z</id>
     <title>web3::cave</title>
-    <updated>2026-11-25T16:37:59.216Z</updated>
+    <updated>2026-11-26T16:10:52.518Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -55,15 +55,6 @@
         <id>https://www.youtube.com/watch?v=cqfl38Ip1ho</id>
         <link href="https://www.youtube.com/watch?v=cqfl38Ip1ho"/>
         <updated>2026-10-28T16:45:00.000Z</updated>
-        <author>
-            <name>freeCodeCamp.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jev Course – Prefill-Only Inference & Decision Models from Scratch]]></title>
-        <id>https://www.youtube.com/watch?v=aZglGvBPQGs</id>
-        <link href="https://www.youtube.com/watch?v=aZglGvBPQGs"/>
-        <updated>2026-10-27T13:05:25.000Z</updated>
         <author>
             <name>freeCodeCamp.org</name>
         </author>
