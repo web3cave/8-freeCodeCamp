@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=aFfeYlz90vw",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=aFfeYlz90vw",
+          "publishedOn": "2026-12-01T14:19:22.000Z",
+          "wordCount": null,
+          "title": "Cybersecurity for Back End Developers – Full Course",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=rCx4SCd4N-s",
           "author": null,
           "description": "",
