@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-03T06:00:35.194Z</id>
+    <id>urn:2026-12-04T14:10:38.018Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-03T06:00:35.194Z</updated>
+    <updated>2026-12-04T14:10:38.018Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent]]></title>
+        <id>https://www.youtube.com/watch?v=5tigibIvyFo</id>
+        <link href="https://www.youtube.com/watch?v=5tigibIvyFo"/>
+        <updated>2026-12-03T13:42:36.000Z</updated>
+        <author>
+            <name>freeCodeCamp.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cybersecurity for Back End Developers – Full Course]]></title>
         <id>https://www.youtube.com/watch?v=aFfeYlz90vw</id>

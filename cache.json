@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=5tigibIvyFo",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=5tigibIvyFo",
+          "publishedOn": "2026-12-03T13:42:36.000Z",
+          "wordCount": null,
+          "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=aFfeYlz90vw",
           "author": null,
           "description": "",
