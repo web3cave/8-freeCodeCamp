@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
+          "publishedOn": "2026-12-04T15:25:01.000Z",
+          "wordCount": null,
+          "title": "Build iOS & Android Apps Using Parallel AI Agents",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=5tigibIvyFo",
           "author": null,
           "description": "",
