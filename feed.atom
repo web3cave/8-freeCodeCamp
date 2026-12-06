@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-05T15:00:40.275Z</id>
+    <id>urn:2026-12-06T15:00:41.322Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-05T15:00:40.275Z</updated>
+    <updated>2026-12-06T15:00:41.322Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -55,15 +55,6 @@
         <id>https://www.youtube.com/watch?v=ajfQWhGQGLE</id>
         <link href="https://www.youtube.com/watch?v=ajfQWhGQGLE"/>
         <updated>2026-11-10T12:00:39.000Z</updated>
-        <author>
-            <name>freeCodeCamp.org</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Godot 4 Roguelike Course – Build a Complete Top-Down Action Game]]></title>
-        <id>https://www.youtube.com/watch?v=eHHxRJulX74</id>
-        <link href="https://www.youtube.com/watch?v=eHHxRJulX74"/>
-        <updated>2026-11-06T15:22:02.000Z</updated>
         <author>
             <name>freeCodeCamp.org</name>
         </author>
