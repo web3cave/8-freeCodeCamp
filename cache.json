@@ -6,6 +6,16 @@
       "siteUrl": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
       "articles": [
         {
+          "id": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+          "author": null,
+          "description": "",
+          "link": "https://www.youtube.com/watch?v=mIIqpQvEkH8",
+          "publishedOn": "2026-12-09T17:29:20.000Z",
+          "wordCount": null,
+          "title": "Build AI Agents From Scratch with JavaScript – Full Course",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.youtube.com/watch?v=DGDjlGCrHB0",
           "author": null,
           "description": "",

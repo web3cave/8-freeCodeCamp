@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-08T17:31:10.636Z</id>
+    <id>urn:2026-12-09T19:49:15.077Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-08T17:31:10.636Z</updated>
+    <updated>2026-12-09T19:49:15.077Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Build AI Agents From Scratch with JavaScript – Full Course]]></title>
+        <id>https://www.youtube.com/watch?v=mIIqpQvEkH8</id>
+        <link href="https://www.youtube.com/watch?v=mIIqpQvEkH8"/>
+        <updated>2026-12-09T17:29:20.000Z</updated>
+        <author>
+            <name>freeCodeCamp.org</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Build iOS & Android Apps Using Parallel AI Agents]]></title>
         <id>https://www.youtube.com/watch?v=DGDjlGCrHB0</id>
